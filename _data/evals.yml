@@ -1,0 +1,20 @@
+# Numbers behind the bar charts in the project posts.
+# rag_ndcg: rag-pdf-retrieval-optimization, rag_system_v1/results/report-card.md
+rag_ndcg:
+  max: 1
+  rows:
+    - { label: "Fixed 80-word chunks (baseline)", value: 0.851, text: "0.851" }
+    - { label: "Section chunks", value: 0.881, text: "0.881" }
+    - { label: "Sections + context line (final)", value: 0.912, text: "0.912", highlight: true }
+    - { label: "Final setup + reranker", value: 0.900, text: "0.900" }
+    - { label: "Hybrid search (RRF)", value: 0.804, text: "0.804" }
+    - { label: "BM25 keyword search", value: 0.698, text: "0.698" }
+
+# diy_failure: synthetic-data-on-home-DIY, src/results/comparison/improvement_report.json
+# The target is an 80% reduction from pass 1: 24% x 0.2 = 4.8%.
+diy_failure:
+  max: 30
+  rows:
+    - { label: "Pass 1: baseline", value: 24, text: "24% (12 of 50)" }
+    - { label: "Pass 2: corrected prompts", value: 22, text: "22% (11 of 50)", highlight: true }
+    - { label: "Target: 80% reduction", value: 4.8, text: "4.8% or less" }

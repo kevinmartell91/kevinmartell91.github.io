@@ -13,20 +13,21 @@ baseurl: ""
 lang: en
 
 # Change to your timezone › http://www.timezoneconverter.com/cgi-bin/findzone/findzone
-timezone: America/Boston
+timezone: America/New_York
 
 # jekyll-seo-tag settings › https://github.com/jekyll/jekyll-seo-tag/blob/master/docs/usage.md
 # ↓ --------------------------
 
 title: Kevin Martell  # the main title
 
-tagline: Easy machine learning tutorials  # it will display as the sub-title
+tagline: Evaluation-first LLM engineering  # it will display as the sub-title
 
 description: >- # used by seo meta and the atom feed
-  Easy machine learning tutorials, by Kevin Martell Luya.
+  Kevin Martell Luya builds and debugs LLM applications evaluation-first:
+  benchmarks, retrieval metrics, LLM judges and error analysis.
 
 # fill in the protocol & hostname for your site, e.g., 'https://username.github.io'
-url: "https://kevinmartellluya.github.io"
+url: "https://kevinmartell91.github.io"
 
 github:
   username: kevinmartell91 # change to your github username
@@ -45,7 +46,7 @@ social:
     - https://github.com/kevinmartell91 # change to your github homepage
     # Uncomment below to add more social links
     # - https://www.facebook.com/username
-    # - https://www.linkedin.com/in/username
+    - https://www.linkedin.com/in/kevin-martell/
 
 google_site_verification: # fill in to your verification string
 
